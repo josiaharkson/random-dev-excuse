@@ -1,0 +1,22 @@
+{
+  "name": "random-dev-excuse",
+  "version": "1.0.0",
+  "description": "Get a random dev excuse!",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/josiaharkson/random-dev-excuse.git"
+  },
+  "keywords": [
+    "Excuse"
+  ],
+  "author": "Josiah Arkson",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/josiaharkson/random-dev-excuse/issues"
+  },
+  "homepage": "https://github.com/josiaharkson/random-dev-excuse#readme"
+}
