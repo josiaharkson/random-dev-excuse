@@ -6,7 +6,6 @@ const excuses = [
   "The internet is slow today.",
   "The backend is returning strange data.",
   "Let's clear the cache and try again.",
-  "It was working yesterday.",
 ];
 
 function getDevExcuse() {
